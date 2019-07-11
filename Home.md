@@ -14,3 +14,4 @@ Quick start:
 # Meeting Minutes
 * [Meeting 2019 06 13](Meeting-2019-06-13)
 * [Meeting 2019 06 27](Meeting-2019-06-27)
+* [Meeting 2019 07 11](Meeting-2019-07-11)
