@@ -4,7 +4,7 @@ Here is a table listing the RFCs, currently in progress. The current `main contr
  **RFC**   **Editor**              **Contributors**                           **PR link**
 ========= ===================== =========================================== ========================================
  RFC-1     Lorenzo Pivetta       **Andrew Goetz**
- RFC-2     David Erb             **Piotr Goryl**
+ RFC-2     David Erb             **Piotr Goryl**                             https://github.com/tango-controls/rfc/pull/36
  RFC-3     Sergi Blanchi-Torné   **Vincent Hardion**                         https://github.com/tango-controls/rfc/pull/7
  RFC-4     Sergi Blanchi-Torné   **Michal Liszcz**                           https://github.com/tango-controls/rfc/pull/32
  RFC-5     Gwenaelle Abeillé     **Reynald Bourtembourg**                    https://github.com/tango-controls/rfc/pull/30
