@@ -3,10 +3,12 @@ Welcome to the rfc wiki!
 # How to contribute
 The process to add or change an RFC is the following:
 
-An RFC is created and modified by pull requests according to the Collective Code Construction Contract (C4).
-The RFC life-cycle SHOULD follow the life-cycle defined in the Consensus-Oriented Specification System (COSS).
+An RFC is created and modified by pull requests according to the Collective Code Construction Contract ([C4](https://rfc.unprotocols.org/spec:1/C4/)).
+The RFC life-cycle SHOULD follow the life-cycle defined in the Consensus-Oriented Specification System ([COSS](https://rfc.unprotocols.org/spec:2/COSS/)).
 
 Quick start:
+* Check [Work in Progress table](Work-in-Progress-RFCs) to see if the RFC you want to work with is not in progress by
+  someone else. If yes please contact the assigned 'main contributor' and use his fork for your base. 
 * Fork the project.
 * When your contribution will be over an rfc that doesn't exist yet, then:
   * Create a new specification by copying the entire X directory.
@@ -17,6 +19,7 @@ Quick start:
 * When you want to propose a modification on an existing rfc:
   * Work as if it was the first case, but be polite and try to contact the contributor and the editor
 
+* Please join us on [Slack](https://tango-controls.slack.com/messages/CKHSF815W/) (if you do not have access, please contact [Piotr](mailto:piotr.goryl@s2innovation.com) or any other editor )
 
 
 # Meeting Minutes
