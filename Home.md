@@ -26,6 +26,7 @@ The RFC life-cycle SHOULD follow the life-cycle defined in the Consensus-Oriente
 * Slack channel: https://tango-controls.slack.com/messages/CKHSF815W/
 * [Work in Progress table](Work-in-Progress-RFCs)
 * [The RFC project README](https://github.com/tango-controls/rfc/blob/draft/README.md) with the Editors list
+* Vidyo room: https://esrf.vidyocloud.com/join/UVrb371ZVe
 
 # Meeting Minutes
 * [Meeting 2019 06 13](Meeting-2019-06-13)
