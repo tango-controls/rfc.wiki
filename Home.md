@@ -7,7 +7,7 @@ An RFC is created and modified by pull requests according to the Collective Code
 
 The RFC life-cycle SHOULD follow the life-cycle defined in the Consensus-Oriented Specification System ([COSS](https://rfc.unprotocols.org/spec:2/COSS/)).
 
-Quick start:
+## Quick start:
 * Check [Work in Progress table](Work-in-Progress-RFCs) and [Issues](https://github.com/tango-controls/rfc/issues) to see if the RFC you want to work with is not in progress by someone else. If yes, please contact the assigned 'main contributor' and use his fork for your base,
 * Please create a related issue if it is not there,
 * Fork the project,
