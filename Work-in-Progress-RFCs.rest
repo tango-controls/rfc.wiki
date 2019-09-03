@@ -5,9 +5,10 @@ Here is a table listing the RFCs, currently in progress. The current `main contr
 ========= ===================== =========================================== ========================================
  RFC-1     Lorenzo Pivetta       **Andrew Goetz**
  RFC-2     Vincent Hardion       **Piotr Goryl**                             https://github.com/tango-controls/rfc/pull/36
- RFC-4     Sergi Blanchi-Torné   **Michal Liszcz**                           https://github.com/tango-controls/rfc/pull/32
  RFC-5     Gwenaelle Abeillé     **Reynald Bourtembourg**                    https://github.com/tango-controls/rfc/pull/30
- RFC-8                                                                       https://github.com/tango-controls/rfc/pull/42
+ RFC-6                           **David Erb**                               https://github.com/tango-controls/rfc/pull/45 
+ RFC-8     Lorenzo Pivetta       **Vincent Hardion**                         https://github.com/tango-controls/rfc/pull/42
+ RFC-10    Reynald Bourtembourg  **Antoine Dupre**
  RFC-12    Vincent Hardion       **Olga Merkulova**                          https://github.com/tango-controls/rfc/pull/38
  RFC-13                          **Igor Khokhriakov**                        https://github.com/tango-controls/rfc/pull/39
 ========= ===================== =========================================== ========================================
