@@ -33,3 +33,6 @@ The RFC life-cycle SHOULD follow the life-cycle defined in the Consensus-Oriente
 * [Meeting 2019 06 27](Meeting-2019-06-27)
 * [Meeting 2019 07 11](Meeting-2019-07-11)
 * [Meeting 2019 07 25](Meeting-2019-07-25)
+* [Meeting 2019 08 08](Meeting-2019-08-08)
+* [Meeting 2019 08 22](Meeting-2019-08-28)
+* [Meeting 2019 09 02](Meeting-2019-09-02)
