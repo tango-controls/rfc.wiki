@@ -9,7 +9,7 @@ The RFC life-cycle SHOULD follow the life-cycle defined in the Consensus-Oriente
 
 ## Quick start:
 * Check [Work in Progress table](Work-in-Progress-RFCs) and [Issues](https://github.com/tango-controls/rfc/issues) to see if the RFC you want to work with is not in progress by someone else. If yes, please contact the assigned 'main contributor' and use his fork for your base,
-* Please create a related issue if it is not there,
+* Please create a related issue if it is not there, follow this [RFC Issue Template](RFC-issue-template)
 * Fork the project,
 * When an RFC doesn't exist yet, then:
   * Create a new specification by copying the entire X directory,
