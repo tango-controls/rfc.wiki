@@ -2,5 +2,5 @@
 
 | Antedee                          | Plan to wrok on                                                |
 |----------------------------------|----------------------------------------------------------------|
-|  Piotr Goryl                     | proposition of re-naming of the READMEs to include number, writing RFC-9, reviewing other RFC-s  |                                |                                                                |
+|  Piotr Goryl                     | follow-up actions from the previous meeting, writing RFC-9, reviewing other RFC-s  |                                |                                                                |
 |                                  |                                                                |
