@@ -12,5 +12,6 @@ Here is a table listing the RFCs, currently in progress. The current `main contr
  RFC-12    Vincent Hardion       **Olga Merkulova**                          https://github.com/tango-controls/rfc/pull/38
  RFC-13                          **Igor Khokhriakov**                        https://github.com/tango-controls/rfc/pull/39
  RFC-14    Sergi Blanch-Torné    **David Erb**                               https://github.com/tango-controls/rfc/issues/46
+ RFC-15                          **Olga Merkulova**                          https://github.com/tango-controls/rfc/pull/53 
 ========= ===================== =========================================== ========================================
 
