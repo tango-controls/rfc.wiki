@@ -8,7 +8,7 @@ These people participate in writing of the RFCs:
 - Sergi Blanch-Torné (ALBA), 
 - Sergi Rubio (ALBA),
 - Lorenzo Pivetta (Elettra),
-- Graziano Scalamera (Elettra)
+- Graziano Scalamera (Elettra),
 - Olga Merkulova (IK),
 - Igor Khokhriakov (IK),
 - Thomas Braun (byte physics),
