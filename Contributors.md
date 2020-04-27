@@ -1,7 +1,6 @@
 These people participate in writing of the RFCs:
 - Vincent Hardion (Max IV),
 - David Erb (Max IV),
-- dtackinc (Max IV),
 - Reynald Bourtembourg (ESRF),
 - Andy Götz (ESRF),
 - Gwenaelle Abeillé (SOLEIL),
