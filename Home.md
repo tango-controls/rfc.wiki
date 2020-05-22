@@ -29,6 +29,7 @@ The RFC life-cycle SHOULD follow the life-cycle defined in the Consensus-Oriente
 * Vidyo room: https://esrf.vidyocloud.com/join/UVrb371ZVe
 
 # Meeting Minutes
+* [Meeting 2020 05 11](Meeting-2020-05-11#minutes)
 * [Meeting 2020 04 20](Meeting-2020-04-20#minutes)
 * [Meeting 2020 04 06](Meeting-2020-04-06)
 * [Meeting 2020 03 23](Meeting-2020-03-23)
