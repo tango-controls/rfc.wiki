@@ -28,10 +28,11 @@ The RFC life-cycle SHOULD follow the life-cycle defined in the Consensus-Oriente
 * [The RFC project README](https://github.com/tango-controls/rfc/blob/draft/README.md) with the Editors list
 * Vidyo room: https://esrf.vidyocloud.com/join/UVrb371ZVe
 
-# Meeting Minutes
+# Recent Meetings Minutes
+* [Meeting 2020 06 08](Meeting-2020-06-08#minutes)
 * [Meeting 2020 05 25](Meeting-2020-05-25#minutes)
 * [Meeting 2020 05 11](Meeting-2020-05-11#minutes)
 * [Meeting 2020 04 20](Meeting-2020-04-20#minutes)
 * [Meeting 2020 04 06](Meeting-2020-04-06)
 * [Meeting 2020 03 23](Meeting-2020-03-23)
-* [Meeting 2020 03 09](Meeting-2020-03-09)
+
